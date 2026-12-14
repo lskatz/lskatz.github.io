@@ -239,6 +239,14 @@ body {
   -ms-interpolation-mode: bicubic;
 }
 
+.page__hero--book .page__hero-image {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 300px;
+  margin: 0 auto;
+}
+
 .page__hero-caption {
   position: absolute;
   bottom: 0;

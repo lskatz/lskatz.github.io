@@ -2,6 +2,8 @@
 title: "Nobody Wrote This Down"
 date: 2026-12-14 00:00:00 +0000
 categories: bioinformatics
+header:
+  teaser: /assets/images/nobody-wrote-this-down-cover.jpg
 ---
 
 *Nobody Wrote This Down: Seven years of the MicroBinfie podcast* is a book by [Nabil-Fareed Alikhan](https://www.happykhan.com/), [Lee Katz](https://lskatz.github.io/), and [Andrew J. Page](https://www.linkedin.com/in/andrewjpage/). It rearranges podcast episodes into a book about bioinformatics and public health practice.
