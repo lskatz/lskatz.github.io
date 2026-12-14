@@ -12,7 +12,7 @@ header:
 
 ## Seven years of the MicroBinfie podcast
 
-*by [Nabil-Fareed Alikhan](https://www.happykhan.com/), Lee Katz, and [Andrew J. Page](https://www.linkedin.com/in/andrewjpage/)*
+*by [Nabil-Fareed Alikhan](https://www.happykhan.com/), [Lee Katz](https://lskatz.github.io/), and [Andrew J. Page](https://www.linkedin.com/in/andrewjpage/)*
 
 *Nobody Wrote This Down* brings episodes of the MicroBinfie podcast together in a readable book about bioinformatics and public health practice. It is free to read online, and a paperback is also available.
 
