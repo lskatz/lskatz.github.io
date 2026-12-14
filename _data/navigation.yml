@@ -11,5 +11,7 @@ main:
 #    url: /chowdown
 #  - title: "Mirrors"
 #    url: /mirror
+  - title: "Book"
+    url: /book/
   - title: "MicroBinfie Podcast"
     url: https://microbinfie.github.io
